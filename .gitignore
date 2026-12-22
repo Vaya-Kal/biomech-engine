@@ -1,0 +1,16 @@
+/third_party/WHAM/
+/checkpoints/
+/data/inputs/
+/data/outputs/
+/data/knowledge/raw/
+/data/knowledge/licenses/
+/data/knowledge/text/
+/data/knowledge/review/
+/data/knowledge/index.sqlite
+/experiments/extraction/results/
+/experiments/extraction/selected-results/
+__pycache__/
+*.py[cod]
+
+# Evaluation run outputs (the test cases in data/evaluation/research_cases.json stay tracked)
+data/evaluation/results/

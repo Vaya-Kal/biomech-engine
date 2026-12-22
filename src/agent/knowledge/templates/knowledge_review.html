@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Knowledge extraction review</title>
+    <style>
+        body { font: 16px system-ui, sans-serif; margin: 24px auto; padding: 0 20px; max-width: 1500px; color: #20242a; }
+        a { color: #175ea8; }
+        summary { cursor: pointer; padding: 12px; }
+        .document { border: 1px solid #ccd3dc; border-radius: 6px; margin: 14px 0; }
+        article { border-top: 1px solid #ccd3dc; padding: 16px; }
+        .comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        img { width: 100%; height: auto; }
+        pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 1000px; overflow: auto; font: 14px/1.6 monospace; }
+        mark { background: #ffe29b; color: #721c00; }
+        .warning { color: #794800; }
+        @media (max-width: 850px) { .comparison { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <h1>Knowledge extraction review</h1>
+    <p>{{ summary.documents }} documents · {{ summary.flagged_pages }} flagged pages · {{ summary.sample_pages }} unflagged samples · {{ summary.preview_failures }} preview failures.</p>
+    <p>Compare the original page with its extracted text. Page numbers are physical PDF pages, not printed labels.
+    Click a preview to enlarge it. Highlighted codes mark unreadable or non-printable characters.</p>
+    <p>This is an inspection queue, not approval. Blank text can conceal figures; unflagged text can still have broken tables or column order.
+    Record decisions manually in <a href="decisions.json">decisions.json</a>. No source text is changed.
+    Eligible pending text is included as unreviewed after content filtering. A flagged page stays on hold unless its suspicious inline equation was excluded.
+    OCR candidates for suspicious equations are suggestions only; compare them with the PDF before using them.
+    Inspect flagged pages and representative samples. Set a document's hold to true if samples reveal broader problems.
+    Mark a page usable only after checking its relevant content, not just its warnings.</p>
+    <details>
+        <summary>Jump to a document</summary>
+        <ul>
+        {% for document in documents if document.status == "extracted" %}
+            <li><a href="#{{ document.source_id }}">{{ document.title }}</a></li>
+        {% endfor %}
+        </ul>
+    </details>
+    {% for document in documents %}
+    {% if document.status != "extracted" %}
+    <p>{{ document.title }}: {{ document.reason }}</p>
+    {% else %}
+    <details id="{{ document.source_id }}" class="document">
+        <summary>{{ document.title }} · {{ document.pages|length }} review pages · {{ document.total_pages }} total pages</summary>
+        {% for page in document.pages %}
+        <article>
+            <h3>PDF page {{ page.page }} · {% if page.flagged %}Flagged page{% else %}Unflagged sample — not automatically approved{% endif %}</h3>
+            <p class="warning">{{ page.warnings }}</p>
+            <p><a href="{{ page.pdf_url }}" target="_blank">Open original PDF at this page</a></p>
+            <div class="comparison">
+                <div>
+                    {% if page.preview_error %}
+                    <p class="warning">Preview failed: {{ page.preview_error }}</p>
+                    {% else %}
+                    <a href="{{ page.image_url }}" target="_blank"><img src="{{ page.image_url }}" loading="lazy" alt="PDF page {{ page.page }}"></a>
+                    {% endif %}
+                </div>
+                <div>
+                    <h4>Extracted text</h4>
+                    <pre>{% for part in page.text_parts %}{% if part.code %}<mark title="Inspect the original glyph">[{{ part.code }}]</mark>{% else %}{{ part.text }}{% endif %}{% else %}[No extracted text]{% endfor %}</pre>
+                    {% if page.ocr_image_url %}
+                    <h4>OCR candidate for suspicious line</h4>
+                    <img src="{{ page.ocr_image_url }}" alt="Cropped PDF line for OCR">
+                    <pre>{{ page.ocr_text or "[OCR found no text]" }}</pre>
+                    {% if page.ocr_error %}<p class="warning">OCR failed: {{ page.ocr_error }}</p>{% endif %}
+                    {% elif page.ocr_error %}
+                    <p class="warning">OCR candidate unavailable: {{ page.ocr_error }}</p>
+                    {% endif %}
+                </div>
+            </div>
+        </article>
+        {% endfor %}
+    </details>
+    {% endif %}
+    {% endfor %}
+</body>
+</html>

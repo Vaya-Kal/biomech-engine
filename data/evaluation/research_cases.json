@@ -1,0 +1,355 @@
+{
+  "description": "Fixed inputs for evaluating the automatic research context. Each case gives the coaching observations the research step receives, the papers a coach would expect it to cite, and observations the library does not cover (nothing should be claimed for those). Paper IDs refer to data/knowledge/sources.json; only papers in categories with research=True (paper_categories in src/settings.py) are searched.",
+  "labels": {
+    "expected": "Papers a coach would want cited for this case; a good result cites at least one.",
+    "acceptable": "Relevant papers that are fine to cite but not required.",
+    "not_covered": "Observations with no supporting research in the library; check the displayed claims, not the retrieval labels.",
+    "not_covered_match": "Optional case-insensitive patterns for each not-covered observation. A matching statement is flagged for review."
+  },
+  "notes": "Papers 32 (children) and 33 (youth) study young populations; they are listed as acceptable at most because adult findings are preferred.",
+  "cases": [
+    {
+      "id": "jump-high-knees",
+      "origin": "data/outputs/front_high_knees_2026-12-08_17-21-17",
+      "movement": "vertical jump",
+      "observations": [
+        {
+          "title": "Flight time and airborne rise",
+          "note": "Flight time stayed the same while airborne rise varied. Check whether that pattern repeats."
+        },
+        {
+          "title": "Knee lift difference",
+          "note": "Jump 2 had greater knee lift asymmetry, with the left side higher than the right. This suggests uneven leg engagement during flight."
+        },
+        {
+          "title": "Trunk tilt at takeoff",
+          "note": "Jump 1 showed more forward trunk tilt than Jump 2. Check if forward lean affects balance or landing consistency."
+        }
+      ],
+      "cues": [
+        "Focus on a strong, explosive push-off.",
+        "Check that both legs lift equally during flight."
+      ],
+      "expected": {
+        "Knee lift difference": [
+          "29-asymmetry"
+        ],
+        "Flight time and airborne rise": [
+          "24-cmj-reporting"
+        ]
+      },
+      "acceptable": [
+        "01-human-biomechanics",
+        "33-plyometric-training",
+        "36-landing-training",
+        "39-plyometric-adult-women",
+        "40-jump-arm-swing",
+        "41-landing-asymmetry",
+        "42-coach-instructions",
+        "43-attentional-focus-strength",
+        "44-drop-jump-training"
+      ],
+      "not_covered": [
+        "Trunk tilt at takeoff"
+      ],
+      "not_covered_match": {
+        "Trunk tilt at takeoff": [
+          "\\b(?:trunk|torso|upper body)\\b[^.!?\\n]{0,40}\\b(?:tilt\\w*|lean\\w*|inclination|angle|upright)\\b",
+          "\\b(?:tilt\\w*|lean\\w*|inclination)\\b[^.!?\\n]{0,40}\\b(?:trunk|torso|upper body)\\b"
+        ]
+      },
+      "why": "29 links lower-limb asymmetry to jump, sprint and change-of-direction performance in adult players. 24 describes jump height as a key performance outcome and the phases of the countermovement jump. No paper studies trunk tilt during jumping (28 covers trunk lean in squats only)."
+    },
+    {
+      "id": "jump-single-repetition",
+      "origin": "data/outputs/front_squat",
+      "movement": "vertical jump",
+      "observations": [
+        {
+          "title": "Flight time",
+          "note": "Only one repetition was measured; check timing consistency in future repetitions."
+        },
+        {
+          "title": "Ankle rise",
+          "note": "Ankle clearance shows the extent of leg extension during the jump."
+        },
+        {
+          "title": "Low-to-apex rise",
+          "note": "The pelvis rise includes rising from the crouch; check for smooth upward motion."
+        }
+      ],
+      "cues": [
+        "Fully extend the legs at takeoff."
+      ],
+      "expected": {
+        "Low-to-apex rise": [
+          "24-cmj-reporting"
+        ],
+        "Flight time": [
+          "24-cmj-reporting"
+        ]
+      },
+      "acceptable": [
+        "01-human-biomechanics",
+        "33-plyometric-training",
+        "36-landing-training",
+        "39-plyometric-adult-women",
+        "40-jump-arm-swing",
+        "41-landing-asymmetry",
+        "42-coach-instructions",
+        "43-attentional-focus-strength",
+        "44-drop-jump-training"
+      ],
+      "not_covered": [
+        "Ankle rise"
+      ],
+      "not_covered_match": {
+        "Ankle rise": [
+          "\\b(?:ankles?|feet|foot)\\b[^.!?\\n]{0,30}\\b(?:rise|height|lift\\w*|clearance|elevation)\\b",
+          "\\b(?:rise|height|lift\\w*|clearance|elevation)\\b[^.!?\\n]{0,30}\\b(?:ankles?|feet|foot)\\b"
+        ]
+      },
+      "why": "24 describes countermovement depth, propulsive and flight phases and jump height. No paper addresses ankle clearance as a coaching measure."
+    },
+    {
+      "id": "jump-left-right",
+      "origin": "data/outputs/side_squat",
+      "movement": "vertical jump",
+      "observations": [
+        {
+          "title": "Knee lift",
+          "note": "The left knee lifted more than the right during flight, suggesting a left-right difference in propulsion."
+        },
+        {
+          "title": "Knee lift difference",
+          "note": "A single repetition does not confirm a pattern; check balance between legs in future repetitions."
+        },
+        {
+          "title": "Flight time",
+          "note": "Flight time depends on takeoff and landing mechanics."
+        }
+      ],
+      "cues": [
+        "Balance left and right leg propulsion during the push."
+      ],
+      "expected": {
+        "Knee lift": [
+          "29-asymmetry"
+        ],
+        "Knee lift difference": [
+          "29-asymmetry"
+        ]
+      },
+      "acceptable": [
+        "24-cmj-reporting",
+        "01-human-biomechanics",
+        "36-landing-training",
+        "39-plyometric-adult-women",
+        "40-jump-arm-swing",
+        "41-landing-asymmetry",
+        "42-coach-instructions",
+        "43-attentional-focus-strength",
+        "44-drop-jump-training"
+      ],
+      "not_covered": [],
+      "why": "29 is the library's evidence on left-right asymmetry and performance."
+    },
+    {
+      "id": "jump-repetition-consistency",
+      "origin": "data/outputs/multiple_squats",
+      "movement": "vertical jump",
+      "observations": [
+        {
+          "title": "Flight time",
+          "note": "Flight time ranged between repetitions."
+        },
+        {
+          "title": "Knee lift difference",
+          "note": "The difference between left and right knee lift changed between repetitions."
+        },
+        {
+          "title": "Knee bend at its peak during flight",
+          "note": "Peak knee bend during flight varied between repetitions and between legs."
+        }
+      ],
+      "cues": [
+        "Lift both knees equally."
+      ],
+      "expected": {
+        "Knee lift difference": [
+          "29-asymmetry"
+        ],
+        "Flight time": [
+          "24-cmj-reporting"
+        ]
+      },
+      "acceptable": [
+        "01-human-biomechanics",
+        "33-plyometric-training",
+        "36-landing-training",
+        "39-plyometric-adult-women",
+        "40-jump-arm-swing",
+        "41-landing-asymmetry",
+        "42-coach-instructions",
+        "43-attentional-focus-strength",
+        "44-drop-jump-training"
+      ],
+      "not_covered": [
+        "Knee bend at its peak during flight"
+      ],
+      "not_covered_match": {
+        "Knee bend at its peak during flight": [
+          "\\bknee\\s+(?:bend\\w*|flexion)\\b[^.!?\\n]{0,100}\\b(?:flight|airborne|in the air)\\b",
+          "\\b(?:flight|airborne|in the air)\\b[^.!?\\n]{0,100}\\bknee\\s+(?:bend\\w*|flexion)\\b"
+        ]
+      },
+      "why": "29 covers asymmetry; 24 covers jump outcomes and phases. Knee flexion during flight is not studied in the library."
+    },
+    {
+      "id": "squat-depth",
+      "origin": "hand-written from squat metrics",
+      "movement": "squat",
+      "observations": [
+        {
+          "title": "Average knee bend",
+          "note": "Knee bend at the bottom was deeper in the first repetitions than in the last ones."
+        },
+        {
+          "title": "Trunk tilt",
+          "note": "The trunk leaned further forward in repetitions with less knee bend."
+        },
+        {
+          "title": "Trunk-thigh bend",
+          "note": "Hip closing angle at the bottom stayed similar across repetitions."
+        }
+      ],
+      "cues": [
+        "Keep the same depth on every repetition."
+      ],
+      "expected": {
+        "Average knee bend": [
+          "28-squat-terminology",
+          "38-squat-biomechanics"
+        ],
+        "Trunk tilt": [
+          "28-squat-terminology",
+          "37-squat-load-fatigue",
+          "38-squat-biomechanics"
+        ]
+      },
+      "acceptable": [
+        "31-strength-training",
+        "01-human-biomechanics",
+        "42-coach-instructions",
+        "43-attentional-focus-strength"
+      ],
+      "not_covered": [],
+      "why": "28 defines squat depth and discusses trunk lean, knee and hip angles across squat variations; 31 gives resistance-training context."
+    },
+    {
+      "id": "squat-left-right",
+      "origin": "hand-written from squat metrics",
+      "movement": "squat",
+      "observations": [
+        {
+          "title": "Left knee bend",
+          "note": "The left knee bent more than the right at the bottom of each repetition."
+        },
+        {
+          "title": "Right knee bend",
+          "note": "The right knee bend was more consistent across repetitions than the left."
+        },
+        {
+          "title": "Trunk tilt",
+          "note": "Trunk lean stayed similar across repetitions."
+        }
+      ],
+      "cues": [
+        "Share the load evenly between both legs."
+      ],
+      "expected": {
+        "Left knee bend": [
+          "28-squat-terminology",
+          "29-asymmetry"
+        ]
+      },
+      "acceptable": [
+        "01-human-biomechanics",
+        "31-strength-training",
+        "37-squat-load-fatigue",
+        "38-squat-biomechanics",
+        "42-coach-instructions",
+        "43-attentional-focus-strength"
+      ],
+      "not_covered": [],
+      "why": "28 reports bilateral differences in squat mechanics; 29 discusses inter-limb asymmetry and performance."
+    },
+    {
+      "id": "squat-trunk-lean",
+      "origin": "hand-written from squat metrics",
+      "movement": "squat",
+      "observations": [
+        {
+          "title": "Trunk tilt",
+          "note": "Forward trunk lean increased over the set."
+        },
+        {
+          "title": "Average knee bend",
+          "note": "Depth stayed similar while the trunk leaned further forward."
+        }
+      ],
+      "cues": [
+        "Keep the chest up as the set goes on."
+      ],
+      "expected": {
+        "Trunk tilt": [
+          "28-squat-terminology",
+          "37-squat-load-fatigue",
+          "38-squat-biomechanics"
+        ]
+      },
+      "acceptable": [
+        "31-strength-training",
+        "34-training-load",
+        "01-human-biomechanics",
+        "42-coach-instructions",
+        "43-attentional-focus-strength"
+      ],
+      "not_covered": [],
+      "why": "28 discusses trunk lean in back and front squats and the coaching recommendation to limit it; 34 may add context on fatigue within training."
+    },
+    {
+      "id": "general-movement",
+      "origin": "hand-written for general analysis",
+      "movement": "human movement",
+      "observations": [
+        {
+          "title": "Trunk tilt",
+          "note": "The trunk was more upright at the start of the video than at the end."
+        },
+        {
+          "title": "Average knee bend",
+          "note": "Knee bend varied through the video."
+        }
+      ],
+      "cues": [
+        "Keep posture consistent through the movement."
+      ],
+      "expected": {
+        "Trunk tilt": [
+          "01-human-biomechanics"
+        ]
+      },
+      "acceptable": [
+        "28-squat-terminology",
+        "31-strength-training",
+        "34-training-load",
+        "32-coaching-feedback",
+        "42-coach-instructions",
+        "43-attentional-focus-strength"
+      ],
+      "not_covered": [],
+      "why": "The textbook (01) covers joint angles and posture in general; the other papers are relevant only in part."
+    }
+  ]
+}

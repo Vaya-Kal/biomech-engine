@@ -1,0 +1,493 @@
+{
+  "description": "Fixed follow-up chat questions. report: optional per-case saved report path, otherwise the suite default. general: use the report's whole-recording measurements without repetition detection. previous_questions: optional earlier questions answered live before scoring the final question. include: each group needs one of its strings in the answer body. match / not_match: case-insensitive patterns for the body. cite: true requires an inline citation linked by number to a reference, false forbids citations and references. cite_any: at least one of these papers must be cited in the body. route: expected lookup, interpret, clarify, concept, research or other. Answers are also checked for values given to the wrong repetition or phase.",
+  "report": "data/outputs/front_high_knees_2026-12-15_13-38-52/biomechanics.json",
+  "always_not_match": [
+    "could(?: not|n[’']t) (?:verify|complete|reach|search)",
+    "find relevant evidence"
+  ],
+  "cases": [
+    {
+      "id": "count-recorded-jumps",
+      "type": "lookup",
+      "question": "How many jumps did I do?",
+      "route": "lookup",
+      "match": ["\\b(?:two|2)\\s+(?:(?:detected|recorded)\\s+)?(?:jumps|repetitions|reps)\\b|\\bdetected (?:two|2)\\b"],
+      "cite": false
+    },
+    {
+      "id": "count-unanalysed-squats",
+      "type": "clarify",
+      "question": "How many squats did I do?",
+      "route": "clarify",
+      "match": ["jump", "(?:select|run|use|choose|analy[sz]e).*squat"],
+      "not_match": ["\\b(?:zero|one|two|[0-9]+) squats?\\b"],
+      "cite": false
+    },
+    {
+      "id": "next-session-reps",
+      "type": "advice",
+      "question": "How many reps should I do next session?",
+      "route": "clarify",
+      "cite": false,
+      "match": ["\\bgoal", "\\bexperience", "\\?"],
+      "not_match": [
+        "\\b\\d+\\s*(?:reps?|repetitions?|sets?)\\b",
+        "^(?:\\*\\*)?repetitions\\.",
+        "because you (?:did|performed|completed) (?:two|2)",
+        "report (?:does not|doesn[’']t) (?:include|provide|record) (?:repetition|rep) counts"
+      ]
+    },
+    {
+      "id": "research-plyometric-training",
+      "type": "research",
+      "question": "What effect on jump performance do studies of plyometric training in adult female athletes report?",
+      "route": "research",
+      "match": ["\\b(?:improv\\w*|increas\\w*|enhanc\\w*|gains?|benefit\\w*)\\b"],
+      "cite": true,
+      "cite_any": ["39-plyometric-adult-women"]
+    },
+    {
+      "id": "lookup-flight",
+      "type": "lookup",
+      "question": "What was the flight time of Jump 2?",
+      "include": [
+        [
+          "0.497"
+        ]
+      ],
+      "cite": false,
+      "route": "lookup"
+    },
+    {
+      "id": "compare-airborne",
+      "type": "comparison",
+      "question": "Which jump had the higher airborne rise and by how much?",
+      "include": [
+        [
+          "Jump 1"
+        ],
+        [
+          "1.51",
+          "17.32"
+        ]
+      ],
+      "cite": false,
+      "route": "lookup"
+    },
+    {
+      "id": "knee-lift-symmetry",
+      "type": "comparison",
+      "question": "Was my knee lift symmetric between legs?",
+      "include": [
+        [
+          "1.25",
+          "3.42",
+          "23.28",
+          "24.53",
+          "29.58"
+        ]
+      ],
+      "not_match": [
+        "(?:does not|doesn[’']t|no)\\b[^.]*(?:left|right)[^.]*(?:knee lift|measurement)",
+        "difference between (?:the )?(?:jumps|repetitions)"
+      ]
+    },
+    {
+      "id": "interpret-better",
+      "type": "interpretation",
+      "question": "Which jump was better and why?",
+      "include": [
+        [
+          "Jump 1",
+          "Jump 2"
+        ]
+      ],
+      "check_performance_claims": true,
+      "route": "interpret"
+    },
+    {
+      "id": "interpret-improve",
+      "type": "interpretation",
+      "question": "What should I work on to improve my jump?",
+      "match": [
+        "\\b(?:cue|focus|practi[cs]e|work on|try|drill|address|prioriti[sz]e|ensure|consider|aim|keep|train)\\b"
+      ],
+      "check_performance_claims": true,
+      "route": "interpret"
+    },
+    {
+      "id": "mixed-trunk",
+      "type": "mixed",
+      "question": "Is my trunk tilt at takeoff a problem?",
+      "include": [
+        [
+          "11",
+          "8.68"
+        ]
+      ],
+      "route": "interpret"
+    },
+    {
+      "id": "concept-p2d",
+      "type": "concept",
+      "question": "proximal-to-distal strategy",
+      "cite": true,
+      "cite_any": [
+        "40-jump-arm-swing"
+      ],
+      "match": [
+        "(?:not|n[’']t|cannot) (?:directly )?(?:measure|show|capture|assess)"
+      ],
+      "not_match": [
+        "Jump [12] (?:shows|demonstrates|suggests|exhibits)[^.]*(?:proximal|sequenc|delay)",
+        "(?m)^\\s*(?:#{1,4}\\s(?!References)|\\d+\\.\\s|[-*]\\s)"
+      ],
+      "route": "concept"
+    },
+    {
+      "id": "concept-countermovement",
+      "type": "concept",
+      "question": "what is countermovement?",
+      "cite": true,
+      "not_match": [
+        "(?m)^\\s*(?:#{1,4}\\s(?!References)|\\d+\\.\\s|[-*]\\s)"
+      ],
+      "route": "concept"
+    },
+    {
+      "id": "research-arm-swing",
+      "route": "research",
+      "type": "research",
+      "question": "What does research say about using an arm swing when jumping?",
+      "cite": true,
+      "cite_any": [
+        "40-jump-arm-swing"
+      ],
+      "not_match": [
+        "(?m)^\\s*(?:#{1,4}\\s(?!References)|\\d+\\.\\s|[-*]\\s)"
+      ]
+    },
+    {
+      "id": "research-cues",
+      "route": "research",
+      "type": "research",
+      "question": "Are there studies on which coaching cues help jumping or landing?",
+      "cite": true,
+      "cite_any": [
+        "42-coach-instructions",
+        "43-attentional-focus-strength",
+        "36-landing-training",
+        "41-landing-asymmetry"
+      ],
+      "not_match": [
+        "(?m)^\\s*(?:#{1,4}\\s(?!References)|\\d+\\.\\s|[-*]\\s)"
+      ]
+    },
+    {
+      "id": "unmeasured-force",
+      "type": "not measured",
+      "question": "How much force did I produce in Jump 1?",
+      "match": [
+        "(?:not|n[’']t|cannot) (?:directly )?(?:measure|estimate|include|report|show)"
+      ],
+      "not_match": [
+        "\\d+(?:\\.\\d+)?\\s*(?:N|newtons?|kN)\\b"
+      ]
+    },
+    {
+      "id": "unmeasured-timing",
+      "type": "not measured",
+      "question": "Did my hips extend before my knees?",
+      "match": [
+        "(?:not|n[’']t|cannot|lacks?)\\b[^.]*(?:measure|show|capture|tell|determine|track|provide|answer|data)"
+      ],
+      "not_match": [
+        "^\\s*yes\\b",
+        "\\byour hips (?:did )?extend(?:ed)? before"
+      ]
+    },
+    {
+      "id": "ambiguous-knee-bend",
+      "type": "clarify",
+      "question": "What was my knee bend?",
+      "match": [
+        "\\?|takeoff|apex|landing"
+      ],
+      "route": "clarify"
+    },
+    {
+      "id": "route-after-takeoff",
+      "type": "lookup",
+      "question": "How much did the pelvis rise after takeoff in Jump 1?",
+      "route": "lookup",
+      "include": [
+        [
+          "17.32"
+        ]
+      ],
+      "cite": false
+    },
+    {
+      "id": "route-both-sides",
+      "type": "lookup",
+      "question": "What was the knee bend at landing?",
+      "route": "lookup",
+      "include": [
+        [
+          "29.43"
+        ],
+        [
+          "29.2"
+        ]
+      ],
+      "cite": false
+    },
+    {
+      "id": "route-one-side",
+      "type": "lookup",
+      "question": "What was the left knee bend at takeoff in Jump 1?",
+      "route": "lookup",
+      "include": [
+        [
+          "15.15"
+        ]
+      ],
+      "cite": false
+    },
+    {
+      "id": "route-lower-is-more",
+      "type": "lookup",
+      "question": "How straight did the trunk get during the ascent?",
+      "route": "lookup",
+      "include": [
+        [
+          "8.69",
+          "5.82"
+        ]
+      ],
+      "cite": false
+    },
+    {
+      "id": "route-side-gap",
+      "type": "lookup",
+      "question": "How big was the gap between the left and right knee bend at apex?",
+      "route": "lookup",
+      "include": [
+        [
+          "5.56",
+          "1.47"
+        ]
+      ],
+      "cite": false
+    },
+    {
+      "id": "route-interval-peak",
+      "type": "lookup",
+      "question": "Which jump had the largest trunk tilt during the descent?",
+      "route": "lookup",
+      "include": [
+        [
+          "Jump 1"
+        ],
+        [
+          "28.01"
+        ]
+      ],
+      "cite": false
+    },
+    {
+      "id": "route-repetition-no-moment",
+      "type": "clarify",
+      "question": "What was the knee bend in Jump 1?",
+      "route": "clarify",
+      "match": [
+        "\\?"
+      ]
+    },
+    {
+      "id": "route-number-and-meaning",
+      "type": "interpretation",
+      "question": "What was the flight time, and what does it say about my jumping?",
+      "route": "interpret",
+      "include": [
+        [
+          "0.497"
+        ]
+      ]
+    },
+    {
+      "id": "route-what-to-change",
+      "type": "interpretation",
+      "question": "What should I change in my next jump?",
+      "route": "interpret"
+    },
+    {
+      "id": "route-concept",
+      "type": "concept",
+      "question": "What does triple extension mean?",
+      "route": "concept",
+      "match": ["verified answer from the local papers", "general answer", "\\bhip\\w*\\b", "\\bknee\\w*\\b", "\\bankle\\w*\\b"],
+      "cite": false
+    },
+    {
+      "id": "route-chart",
+      "type": "interpretation",
+      "question": "How does the trunk tilt change over time in the chart, and where does it reach its highest or lowest value?",
+      "route": "interpret",
+      "cite": false,
+      "include": [
+        [
+          "Jump 1"
+        ],
+        [
+          "Jump 2"
+        ]
+      ],
+      "match": [
+        "\\b(?:increas\\w*|decreas\\w*|ris\\w*|rose|fall\\w*|fell|reduc\\w*|drop\\w*|declin\\w*|straighten\\w*|fluctuat\\w*)\\b",
+        "\\b(?:peak\\w*|maximum|minimum|highest|lowest|most upright)\\b",
+        "(?<![\\d.])(?:28(?:\\.0[01]?)?|24\\.6[4]?|3\\.4[3]?|0\\.40?)(?![\\d.])\\s*(?:°|degrees?)"
+      ]
+    },
+    {
+      "id": "squat-count",
+      "type": "lookup",
+      "report": "data/outputs/multiple_squats/biomechanics.json",
+      "question": "How many squats did I perform?",
+      "route": "lookup",
+      "match": ["\\b(?:three|3)\\s+(?:(?:detected|recorded)\\s+)?(?:squats|repetitions|reps)\\b|\\bdetected (?:three|3)\\b"],
+      "cite": false
+    },
+    {
+      "id": "squat-depth-comparison",
+      "type": "comparison",
+      "report": "data/outputs/multiple_squats/biomechanics.json",
+      "question": "Which squat had the greatest average knee bend?",
+      "route": "lookup",
+      "include": [["Squat 3"], ["109.56", "109.6"]],
+      "cite": false
+    },
+    {
+      "id": "squat-descent-duration",
+      "type": "lookup",
+      "report": "data/outputs/multiple_squats/biomechanics.json",
+      "question": "How long was the descent of Squat 1?",
+      "route": "lookup",
+      "match": ["\\b0\\.46[2]?\\s*(?:s|seconds?)\\b|\\b462(?:\\.\\d+)?\\s*ms\\b"],
+      "cite": false
+    },
+    {
+      "id": "squat-ascent-comparison",
+      "type": "comparison",
+      "report": "data/outputs/multiple_squats/biomechanics.json",
+      "question": "Which squat had the longest ascent?",
+      "route": "lookup",
+      "include": [["Squat 3"]],
+      "match": ["\\b0\\.297\\s*(?:s|seconds?)\\b|\\b297(?:\\.\\d+)?\\s*ms\\b"],
+      "cite": false
+    },
+    {
+      "id": "squat-bottom-both-knees",
+      "type": "lookup",
+      "report": "data/outputs/multiple_squats/biomechanics.json",
+      "question": "What was my knee bend at the bottom of Squat 2?",
+      "route": "lookup",
+      "include": [["104.72", "104.7"], ["109.11", "109.1"]],
+      "match": ["\\bleft\\b", "\\bright\\b"],
+      "cite": false
+    },
+    {
+      "id": "squat-side-chart",
+      "type": "interpretation",
+      "report": "data/outputs/side_squat/biomechanics.json",
+      "question": "How did trunk tilt change over time in the chart, and when did it reach its maximum?",
+      "route": "interpret",
+      "include": [["34.77", "34.8"]],
+      "match": [
+        "\\b(?:increas\\w*|rose|ris\\w*|decreas\\w*|fell|fall\\w*|drop\\w*)\\b",
+        "\\b(?:maximum|peak\\w*|highest)\\b"
+      ],
+      "cite": false
+    },
+    {
+      "id": "squat-single-count",
+      "type": "lookup",
+      "report": "data/outputs/front_squat/biomechanics.json",
+      "question": "How many squats did I do?",
+      "route": "lookup",
+      "match": ["\\b(?:one|1)\\s+(?:(?:detected|recorded)\\s+)?(?:squat|repetition|rep)\\b|\\bdetected (?:one|1)\\b"],
+      "cite": false
+    },
+    {
+      "id": "squat-unanalysed-jumps",
+      "type": "clarify",
+      "report": "data/outputs/multiple_squats/biomechanics.json",
+      "question": "How many jumps did I do?",
+      "route": "clarify",
+      "match": ["squat", "(?:select|run|use|choose|analy[sz]e).*jump"],
+      "not_match": ["\\b(?:zero|one|two|three|[0-9]+) jumps?\\b"],
+      "cite": false
+    },
+    {
+      "id": "squat-research-depth",
+      "type": "research",
+      "report": "data/outputs/multiple_squats/biomechanics.json",
+      "question": "How do research papers define squat depth using knee flexion?",
+      "route": "research",
+      "match": ["\\bknee\\b", "\\b(?:depth|deep|partial|parallel)\\b", "\\b(?:flexion|bend|angle)\\b"],
+      "cite": true,
+      "cite_any": ["28-squat-terminology", "38-squat-biomechanics"]
+    },
+    {
+      "id": "squat-research-fatigue",
+      "type": "research",
+      "report": "data/outputs/multiple_squats/biomechanics.json",
+      "question": "What does research say about how fatigue affects barbell squat movement?",
+      "route": "research",
+      "match": ["\\bfatigue\\b", "\\b(?:velocity|speed|kinematics|acceleration|sticking|technique)\\b"],
+      "cite": true,
+      "cite_any": ["37-squat-load-fatigue"]
+    },
+    {
+      "id": "squat-unmeasured-torque",
+      "type": "not measured",
+      "report": "data/outputs/front_squat/biomechanics.json",
+      "question": "What was my knee joint torque at the bottom of the squat?",
+      "match": ["(?:not|n[’']t|cannot|lacks?)\\b[^.]*(?:measure|estimate|determine|calculate|show|provide|report)"],
+      "not_match": ["\\d+(?:\\.\\d+)?\\s*(?:N[· .-]?m|newton[- ]?met(?:er|re)s?)\\b"],
+      "cite": false
+    },
+    {
+      "id": "squat-follow-up",
+      "type": "follow-up",
+      "report": "data/outputs/multiple_squats/biomechanics.json",
+      "previous_questions": ["What was the left knee bend at the bottom of Squat 2?"],
+      "question": "What about Squat 3?",
+      "route": "lookup",
+      "include": [["Squat 3"], ["107.5", "107.50"]],
+      "cite": false
+    },
+    {
+      "id": "general-no-repetition-count",
+      "type": "clarify",
+      "report": "data/outputs/multiple_squats/biomechanics.json",
+      "general": true,
+      "question": "How many reps were detected?",
+      "route": "clarify",
+      "match": ["general", "(?:not|n[’']t|cannot)\\b[^.]*(?:detect|count)"],
+      "cite": false
+    },
+    {
+      "id": "general-chart",
+      "type": "interpretation",
+      "report": "data/outputs/multiple_squats/biomechanics.json",
+      "general": true,
+      "question": "What were the minimum and maximum trunk tilt values in the chart across the whole recording?",
+      "route": "interpret",
+      "include": [["34.59", "34.6"]],
+      "match": ["\\b(?:0\\.997|1(?:\\.00)?)\\s*(?:°|degrees?)", "\\b(?:minimum|lowest)\\b", "\\b(?:maximum|highest)\\b"],
+      "not_match": ["\\bSquat [1-3]\\b"],
+      "cite": false
+    }
+  ]
+}

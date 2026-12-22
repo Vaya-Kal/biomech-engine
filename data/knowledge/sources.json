@@ -1,0 +1,1899 @@
+{
+  "schema_version": "1.0.0",
+  "selected_on": "2026-10-12",
+  "scope": "Curated academic references for general biomechanics, measurement validation, pipeline methods, movement interpretation and coaching.",
+  "selection_notes": "Initial relevance and reuse screening, not a systematic review, formal risk-of-bias assessment, or claim of scientific consensus. Foundational references and recent research are deliberately mixed.",
+  "usage_rules": [
+    "Cite retrieved evidence with authors, title, year, DOI or source URL, and license; preserve upstream attribution and mark modifications.",
+    "Do not index figures, logos or separately credited third-party material without checking their specific permissions.",
+    "Distinguish study populations, camera setups, measurement methods and coordinate conventions; none of these sources validates this application's ViTPose + WHAM pipeline.",
+    "External documents supply interpretation, not values for a user's video; application measurement definitions remain authoritative.",
+    "Do not infer force, torque, power, injury risk or clinical safety from the application's kinematics.",
+    "Inspect downloaded full texts before indexing; keep held and excluded material out of agent retrieval.",
+    "For NLM repository copies, acknowledge NLM PubMed Central as the source, do not imply NIH/NLM endorsement, and disclose that this collection is a snapshot retrieved on 2026-10-12.",
+    "Coaching evidence is population-, goal-, and context-specific. Request age, experience, goals and relevant training history before personalizing advice; do not treat position stands, reviews or current opinions as unanimous scientific consensus."
+  ],
+  "sources": [
+    {
+      "id": "01-human-biomechanics",
+      "title": "Biomechanics of Human Movement",
+      "year": 2020,
+      "type": "book",
+      "category": "biomechanics_basics",
+      "doi": null,
+      "url": "https://pressbooks.bccampus.ca/humanbiomechanics/",
+      "topics": [
+        "anatomy",
+        "joint_angles",
+        "kinematics"
+      ],
+      "setup": "Introductory textbook",
+      "limitations": "Modified from OpenStax material; preserve upstream attribution and check separately credited material.",
+      "authors": [
+        "Karine Hamm"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://pressbooks.bccampus.ca/humanbiomechanics/",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/01-human-biomechanics.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/01-human-biomechanics.pdf",
+        "url": "https://pressbooks.bccampus.ca/humanbiomechanics/open/download?type=print_pdf",
+        "format": "pdf",
+        "bytes": 75516526,
+        "sha256": "4bb936aa15a0ba2a02f4d794608b3a6c296f09828786ded1bdf7cfdfa0eda77d",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "BCcampus Pressbooks; adapted from OpenStax",
+      "attribution_note": "Retain Karine Hamm and OpenStax attribution, the original source credits and download notice from the book. OpenStax logos, wordmarks and covers are excluded from its CC license."
+    },
+    {
+      "id": "02-opensim",
+      "title": "OpenSim: Simulating musculoskeletal dynamics and neuromuscular control to study human and animal movement",
+      "year": 2018,
+      "type": "methods",
+      "category": "methods_and_statistics",
+      "doi": "10.1371/journal.pcbi.1006223",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006223",
+      "topics": [
+        "musculoskeletal_models",
+        "kinematics",
+        "dynamics"
+      ],
+      "setup": "Musculoskeletal modeling",
+      "limitations": "Model-derived forces require inputs and assumptions absent from this pipeline.",
+      "authors": [
+        "Ajay Seth",
+        "Jennifer L. Hicks",
+        "Thomas K. Uchida",
+        "Ayman Habib",
+        "Christopher L. Dembia",
+        "James J. Dunne",
+        "Carmichael F. Ong",
+        "Matthew S. DeMers",
+        "Apoorva Rajagopal",
+        "Matthew Millard",
+        "Samuel R. Hamner",
+        "Edith M. Arnold",
+        "Jennifer R. Yong",
+        "Shrinidhi K. Lakshmikanth",
+        "Michael A. Sherman",
+        "Joy P. Ku",
+        "Scott L. Delp"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006223",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/02-opensim.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/02-opensim.pdf",
+        "url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1006223&type=printable",
+        "format": "pdf",
+        "bytes": 15594041,
+        "sha256": "47042a8c718ba9cd2633e41f26e747e2606640e8c78f50df193af117f88ea27f",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "PLOS Computational Biology"
+    },
+    {
+      "id": "03-moco",
+      "title": "OpenSim Moco: Musculoskeletal optimal control",
+      "year": 2020,
+      "type": "methods",
+      "category": "methods_and_statistics",
+      "doi": "10.1371/journal.pcbi.1008493",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008493",
+      "topics": [
+        "simulation",
+        "model_assumptions"
+      ],
+      "setup": "Optimal-control simulations",
+      "limitations": "Technical background, not evidence that this application measures forces or muscle activation.",
+      "authors": [
+        "Christopher L. Dembia",
+        "Nicholas A. Bianco",
+        "Antoine Falisse",
+        "Jennifer L. Hicks",
+        "Scott L. Delp"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008493",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/03-moco.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/03-moco.pdf",
+        "url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1008493&type=printable",
+        "format": "pdf",
+        "bytes": 2612933,
+        "sha256": "25829e8580eae226cd2cdd61876fffa5faa7ee93f8c955c48b35b32734e9ebb2",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "PLOS Computational Biology"
+    },
+    {
+      "id": "04-icc",
+      "title": "Intraclass correlation – A discussion and demonstration of basic features",
+      "year": 2019,
+      "type": "methods",
+      "category": "methods_and_statistics",
+      "doi": "10.1371/journal.pone.0219854",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0219854",
+      "topics": [
+        "reliability",
+        "statistics"
+      ],
+      "setup": "Reliability statistics",
+      "limitations": "ICC depends on the study design and population; it is not a per-frame pose confidence score.",
+      "authors": [
+        "David Liljequist",
+        "Britt Elfving",
+        "Kirsti Skavberg Roaldsen"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0219854",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/04-icc.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/04-icc.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0219854&type=printable",
+        "format": "pdf",
+        "bytes": 2738658,
+        "sha256": "1f3a7c8b763b9f5f49dae5fcba9830d00064875db5318a5dd709acc6c175158d",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "PLOS ONE"
+    },
+    {
+      "id": "05-agreement",
+      "title": "Statistical Methods Used to Test for Agreement of Medical Instruments Measuring Continuous Variables in Method Comparison Studies: A Systematic Review",
+      "year": 2012,
+      "type": "systematic_review",
+      "category": "methods_and_statistics",
+      "doi": "10.1371/journal.pone.0037908",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0037908",
+      "topics": [
+        "agreement",
+        "validation",
+        "statistics"
+      ],
+      "setup": "Method-comparison studies",
+      "limitations": "Correlation and agreement answer different questions; this is foundational, not recent motion-capture research.",
+      "authors": [
+        "Rafdzah Zaki",
+        "Awang Bulgiba",
+        "Roshidi Ismail",
+        "Noor Azina Ismail"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verified": true,
+        "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3360667.1/PMC3360667.1.xml?md5=56c370d751bbd79c50281095397edc52",
+        "evidence_file": "data/knowledge/licenses/05-agreement.license.xml",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/05-agreement.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3360667.1/PMC3360667.1.pdf?md5=558b2d6ba6cec73edbea8d8838af37b1",
+        "format": "pdf",
+        "bytes": 224818,
+        "sha256": "c9a9beaf717a124915a35d61d887cded091931ad7b25d0c274b5141f76be7350",
+        "retrieved_on": "2026-10-12",
+        "repository": "NLM PubMed Central Open Access Dataset",
+        "repository_version": 1,
+        "is_manuscript": false,
+        "is_retracted": false
+      },
+      "journal": "PLoS ONE",
+      "pmcid": "PMC3360667"
+    },
+    {
+      "id": "06-rom-reliability",
+      "title": "Intra- and inter-rater reliability of joint range of motion tests using tape measure, digital inclinometer and inertial motion capturing",
+      "year": 2020,
+      "type": "validation",
+      "category": "methods_and_statistics",
+      "doi": "10.1371/journal.pone.0243646",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0243646",
+      "topics": [
+        "range_of_motion",
+        "reliability"
+      ],
+      "setup": "Manual and inertial ROM measurements",
+      "limitations": "Clinical ROM tests are not interchangeable with whole-video geometric angle ranges.",
+      "authors": [
+        "Laura Fraeulin",
+        "Fabian Holzgreve",
+        "Mark Brinkbäumer",
+        "Anna Dziuba",
+        "David Friebe",
+        "Stefanie Klemz",
+        "Marco Schmitt",
+        "Anna-Lena Theis A.",
+        "Sarah Tenberg",
+        "Anke van Mark",
+        "Christian Maurer-Grubinger",
+        "Daniela Ohlendorf"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0243646",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/06-rom-reliability.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/06-rom-reliability.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0243646&type=printable",
+        "format": "pdf",
+        "bytes": 1047238,
+        "sha256": "3a24213799ebc7b177bcf96014b5b84813ed6b581b434fcdac7105c52fbbe9ff",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "PLOS ONE"
+    },
+    {
+      "id": "07-addbiomechanics",
+      "title": "AddBiomechanics: Automating model scaling, inverse kinematics, and inverse dynamics from human motion data through sequential optimization",
+      "year": 2023,
+      "type": "methods",
+      "category": "methods_and_statistics",
+      "doi": "10.1371/journal.pone.0295152",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0295152",
+      "topics": [
+        "scaling",
+        "inverse_kinematics",
+        "validation"
+      ],
+      "setup": "Marker trajectories and biomechanical models",
+      "limitations": "Not a validation of monocular WHAM reconstruction.",
+      "authors": [
+        "Keenon Werling",
+        "Nicholas A. Bianco",
+        "Michael Raitor",
+        "Jon Stingel",
+        "Jennifer L. Hicks",
+        "Steven H. Collins",
+        "Scott L. Delp",
+        "C. Karen Liu"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0295152",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/07-addbiomechanics.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/07-addbiomechanics.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0295152&type=printable",
+        "format": "pdf",
+        "bytes": 2263272,
+        "sha256": "cf1dbfd0f86a54d30ef70f5a362e5b3413bbe5a026bb58b24a70b7b4a7cfa87e",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "PLOS ONE"
+    },
+    {
+      "id": "08-opensense",
+      "title": "OpenSense: An open-source toolbox for inertial-measurement-unit-based measurement of lower extremity kinematics over long durations",
+      "year": 2022,
+      "type": "validation",
+      "category": "methods_and_statistics",
+      "doi": "10.1186/s12984-022-01001-x",
+      "url": "https://link.springer.com/article/10.1186/s12984-022-01001-x",
+      "topics": [
+        "joint_angles",
+        "reliability",
+        "inertial_sensors"
+      ],
+      "setup": "IMU-based measurements",
+      "limitations": "Sensor-specific accuracy must not be applied to video-based measurements.",
+      "authors": [
+        "Mazen Al Borno",
+        "Johanna O’Day",
+        "Vanessa Ibarra",
+        "James Dunne",
+        "Ajay Seth",
+        "Ayman Habib",
+        "Carmichael Ong",
+        "Jennifer Hicks",
+        "Scott Uhlrich",
+        "Scott Delp"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://link.springer.com/article/10.1186/s12984-022-01001-x",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/08-opensense.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/08-opensense.pdf",
+        "url": "https://link.springer.com/content/pdf/10.1186/s12984-022-01001-x.pdf",
+        "format": "pdf",
+        "bytes": 1356363,
+        "sha256": "77ffeb61bde2e0838edeecbf261bed33eec544cdd633614171b09472e6296163",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Journal of NeuroEngineering and Rehabilitation"
+    },
+    {
+      "id": "09-single-camera-review",
+      "title": "Healthcare applications of single camera markerless motion capture: a scoping review",
+      "year": 2022,
+      "type": "scoping_review",
+      "category": "motion_capture",
+      "doi": "10.7717/peerj.13517",
+      "url": "https://peerj.com/articles/13517/",
+      "topics": [
+        "single_camera",
+        "occlusion",
+        "validation"
+      ],
+      "setup": "Single-camera systems, including depth sensors",
+      "limitations": "Included technologies and patient groups differ from a single RGB camera with WHAM.",
+      "authors": [
+        "Bradley Scott",
+        "Martin Seyres",
+        "Fraser Philp",
+        "Edward K. Chadwick",
+        "Dimitra Blana"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verified": true,
+        "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9148557.1/PMC9148557.1.xml?md5=7bec0bac79a0aa67321d7e59ef04312d",
+        "evidence_file": "data/knowledge/licenses/09-single-camera-review.license.xml",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/09-single-camera-review.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9148557.1/PMC9148557.1.pdf?md5=d53b5e27748a689483f13cce2c0097a6",
+        "format": "pdf",
+        "bytes": 287113,
+        "sha256": "4b12ed9342f92e857ea793a150fa148dd7d77f6104a8f48470d45bcc1662104d",
+        "retrieved_on": "2026-10-12",
+        "repository": "NLM PubMed Central Open Access Dataset",
+        "repository_version": 1,
+        "is_manuscript": false,
+        "is_retracted": false
+      },
+      "journal": "PeerJ",
+      "pmcid": "PMC9148557"
+    },
+    {
+      "id": "10-gait-limitations",
+      "title": "Applications and limitations of current markerless motion capture methods for clinical gait biomechanics",
+      "year": 2022,
+      "type": "review",
+      "category": "motion_capture",
+      "doi": "10.7717/peerj.12995",
+      "url": "https://peerj.com/articles/12995/",
+      "topics": [
+        "gait",
+        "joint_angles",
+        "limitations"
+      ],
+      "setup": "Clinical gait and markerless systems",
+      "limitations": "Gait findings do not automatically generalize to jumps or clinical decisions.",
+      "authors": [
+        "Logan Wade",
+        "Laurie Needham",
+        "Polly McGuigan",
+        "James Bilzon"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verified": true,
+        "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8884063.1/PMC8884063.1.xml?md5=1ebdcbaf71b4cf80c6ed7fbcb1e102b5",
+        "evidence_file": "data/knowledge/licenses/10-gait-limitations.license.xml",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/10-gait-limitations.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8884063.1/PMC8884063.1.pdf?md5=6ed7239c4b0311491d24ef5af6a4e8e6",
+        "format": "pdf",
+        "bytes": 16701918,
+        "sha256": "18420449c73549d51ec68ce0296a6075332f1dbcd501a2a1baa5b32cc197e4de",
+        "retrieved_on": "2026-10-12",
+        "repository": "NLM PubMed Central Open Access Dataset",
+        "repository_version": 1,
+        "is_manuscript": false,
+        "is_retracted": false
+      },
+      "journal": "PeerJ",
+      "pmcid": "PMC8884063"
+    },
+    {
+      "id": "11-rehabilitation-review",
+      "title": "A systematic review of the applications of markerless motion capture (MMC) technology for clinical measurement in rehabilitation",
+      "year": 2023,
+      "type": "systematic_review",
+      "category": "motion_capture",
+      "doi": "10.1186/s12984-023-01186-9",
+      "url": "https://link.springer.com/article/10.1186/s12984-023-01186-9",
+      "topics": [
+        "validation",
+        "rehabilitation",
+        "limitations"
+      ],
+      "setup": "Clinical measurement across markerless technologies",
+      "limitations": "Population-, task-, and system-specific evidence; not a clinical endorsement of this application.",
+      "authors": [
+        "Winnie W. T. Lam",
+        "Yuk Ming Tang",
+        "Kenneth N. K. Fong"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://link.springer.com/article/10.1186/s12984-023-01186-9",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/11-rehabilitation-review.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/11-rehabilitation-review.pdf",
+        "url": "https://link.springer.com/content/pdf/10.1186/s12984-023-01186-9.pdf",
+        "format": "pdf",
+        "bytes": 1140832,
+        "sha256": "45243a99c43eaf75ae1c4223e7ffb44808912a1fa3404abfa2ba38a9cfef17b2",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Journal of NeuroEngineering and Rehabilitation"
+    },
+    {
+      "id": "12-gait-meta-analysis",
+      "title": "Accuracy, Validity, and Reliability of Markerless Camera-Based 3D Motion Capture Systems versus Marker-Based 3D Motion Capture Systems in Gait Analysis: A Systematic Review and Meta-Analysis",
+      "year": 2024,
+      "type": "systematic_review_meta_analysis",
+      "category": "motion_capture",
+      "doi": "10.3390/s24113686",
+      "url": "https://www.mdpi.com/1424-8220/24/11/3686",
+      "topics": [
+        "gait",
+        "accuracy",
+        "reliability"
+      ],
+      "setup": "3D camera-based versus marker-based gait analysis",
+      "limitations": "Spatiotemporal accuracy and joint-angle accuracy must be interpreted separately.",
+      "authors": [
+        "Sofia Scataglini",
+        "Eveline Abts",
+        "Cas Van Bocxlaer",
+        "Maxime Van den Bussche",
+        "Sara Meletani",
+        "Steven Truijen"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-03686/article_deploy/sensors-24-03686.pdf",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/12-gait-meta-analysis.pdf",
+        "url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-03686/article_deploy/sensors-24-03686.pdf",
+        "format": "pdf",
+        "bytes": 1449761,
+        "sha256": "582ee4ebeb50275e70f77294339cdbf450ad72b5aa53f4aaff531be33a14cec9",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Sensors"
+    },
+    {
+      "id": "13-opencap-review",
+      "title": "Validations and applications of markerless motion capture using OpenCap: a scoping review",
+      "year": 2026,
+      "type": "scoping_review",
+      "category": "motion_capture",
+      "doi": "10.3389/fdgth.2026.1882536",
+      "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1882536/full",
+      "topics": [
+        "multi_camera",
+        "validation",
+        "limitations"
+      ],
+      "setup": "OpenCap studies across tasks and populations",
+      "limitations": "Recent synthesis, not established scientific consensus; OpenCap is not WHAM.",
+      "authors": [
+        "Xiaochen Zhang",
+        "Dunkai Mao",
+        "Haonan Shang",
+        "Liuchen Ma",
+        "Juncheng Jia",
+        "Jia Yu",
+        "Ming Zhang"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1882536/full",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/13-opencap-review.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/13-opencap-review.pdf",
+        "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1882536/pdf",
+        "format": "pdf",
+        "bytes": 1944076,
+        "sha256": "f7fba56bc21825f6002f711fd36ce9036901de674cf90fe45875cf4642868f57",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Frontiers in Digital Health"
+    },
+    {
+      "id": "14-opencap",
+      "title": "OpenCap: Human movement dynamics from smartphone videos",
+      "year": 2023,
+      "type": "validation",
+      "category": "motion_capture",
+      "doi": "10.1371/journal.pcbi.1011462",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011462",
+      "topics": [
+        "multi_camera",
+        "squat",
+        "jump",
+        "gait"
+      ],
+      "setup": "Two or more smartphones, biomechanical models and laboratory reference systems",
+      "limitations": "Reported kinematic and dynamic errors do not validate the single-camera pipeline.",
+      "authors": [
+        "Scott D. Uhlrich",
+        "Antoine Falisse",
+        "Łukasz Kidziński",
+        "Julie Muccini",
+        "Michael Ko",
+        "Akshay S. Chaudhari",
+        "Jennifer L. Hicks",
+        "Scott L. Delp"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011462",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/14-opencap.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/14-opencap.pdf",
+        "url": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1011462&type=printable",
+        "format": "pdf",
+        "bytes": 2041295,
+        "sha256": "764163ecf64f1dd72571f911b3d74259809825b465539fbc9b161ae9910a36b9",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "PLOS Computational Biology"
+    },
+    {
+      "id": "15-openpose-multi-camera",
+      "title": "Evaluation of 3D Markerless Motion Capture Accuracy Using OpenPose With Multiple Video Cameras",
+      "year": 2020,
+      "type": "validation",
+      "category": "motion_capture",
+      "doi": "10.3389/fspor.2020.00050",
+      "url": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2020.00050/full",
+      "topics": [
+        "multi_camera",
+        "joint_positions",
+        "recording_conditions"
+      ],
+      "setup": "Multi-camera OpenPose versus marker-based capture",
+      "limitations": "Joint-position accuracy is not anatomical joint-angle accuracy.",
+      "authors": [
+        "Nobuyasu Nakano",
+        "Tetsuro Sakura",
+        "Kazuhiro Ueda",
+        "Leon Omura",
+        "Arata Kimura",
+        "Yoichi Iino",
+        "Senshi Fukashiro",
+        "Shinsuke Yoshioka"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2020.00050/full",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/15-openpose-multi-camera.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/15-openpose-multi-camera.pdf",
+        "url": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2020.00050/pdf",
+        "format": "pdf",
+        "bytes": 997943,
+        "sha256": "e80387db5bae310dab29fa4d7cc411018c4224346ea874995843509f9b82bc6a",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Frontiers in Sports and Active Living"
+    },
+    {
+      "id": "16-automated-workflow",
+      "title": "The development and evaluation of a fully automated markerless motion capture workflow",
+      "year": 2022,
+      "type": "validation",
+      "category": "motion_capture",
+      "doi": "10.1016/j.jbiomech.2022.111338",
+      "url": "https://doi.org/10.1016/j.jbiomech.2022.111338",
+      "topics": [
+        "gait",
+        "running",
+        "jump",
+        "inverse_kinematics"
+      ],
+      "setup": "Automated markerless versus marker-based workflow",
+      "limitations": "System-specific validation; not a measurement of this application's accuracy.",
+      "authors": [
+        "Laurie Needham",
+        "Murray Evans",
+        "Logan Wade",
+        "Darren P. Cosker",
+        "Miranda Polly McGuigan",
+        "James L. Bilzon",
+        "Steffi L. Colyer"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://api.elsevier.com/content/article/pii/S0021929022003797?httpAccept=text/xml",
+        "evidence_file": "data/knowledge/licenses/16-automated-workflow.license.xml",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/16-automated-workflow.pdf",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0021929022003797",
+        "format": "pdf",
+        "bytes": 10170544,
+        "sha256": "4d1260671f7b0b1d8ef909bd1cb65567c543e1ed5f1927ebf0aed96f9c5e375e",
+        "retrieved_on": "2026-10-12",
+        "method": "manual_import",
+        "imported_from": "/home/vagia/Downloads/pdfs/1-s2.0-S0021929022003797-main.pdf"
+      },
+      "journal": "Journal of Biomechanics"
+    },
+    {
+      "id": "17-camera-planes",
+      "title": "Examination of 2D frontal and sagittal markerless motion capture: Implications for markerless applications",
+      "year": 2023,
+      "type": "validation",
+      "category": "motion_capture",
+      "doi": "10.1371/journal.pone.0293917",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0293917",
+      "topics": [
+        "camera_view",
+        "joint_angles",
+        "single_camera"
+      ],
+      "setup": "2D frontal and sagittal measurements",
+      "limitations": "Projected 2D angles must not be conflated with anatomical 3D rotations.",
+      "authors": [
+        "Logan Wade",
+        "Laurie Needham",
+        "Murray Evans",
+        "Polly McGuigan",
+        "Steffi Colyer",
+        "Darren Cosker",
+        "James Bilzon"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0293917",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/17-camera-planes.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/17-camera-planes.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0293917&type=printable",
+        "format": "pdf",
+        "bytes": 1321854,
+        "sha256": "e50da65b2d7b655e86706bb15751e779ecba5871318db987ff25015c372ad0a2",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "PLOS ONE"
+    },
+    {
+      "id": "18-pose2sim-robustness",
+      "title": "Pose2Sim: An End-to-End Workflow for 3D Markerless Sports Kinematics—Part 1: Robustness",
+      "year": 2021,
+      "type": "validation",
+      "category": "motion_capture",
+      "doi": "10.3390/s21196530",
+      "url": "https://www.mdpi.com/1424-8220/21/19/6530",
+      "topics": [
+        "multi_camera",
+        "recording_conditions",
+        "robustness"
+      ],
+      "setup": "Multi-camera triangulation and inverse kinematics",
+      "limitations": "Robustness under recording changes is distinct from measurement accuracy.",
+      "authors": [
+        "David Pagnon",
+        "Mathieu Domalain",
+        "Lionel Reveret"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://mdpi-res.com/d_attachment/sensors/sensors-21-06530/article_deploy/sensors-21-06530.pdf",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/18-pose2sim-robustness.pdf",
+        "url": "https://mdpi-res.com/d_attachment/sensors/sensors-21-06530/article_deploy/sensors-21-06530.pdf",
+        "format": "pdf",
+        "bytes": 10962428,
+        "sha256": "8b12c462f1fd0446d456c967f8fb48bf40ef7081d2907407189deb9a7cede73b",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Sensors"
+    },
+    {
+      "id": "19-pose2sim-accuracy",
+      "title": "Pose2Sim: An End-to-End Workflow for 3D Markerless Sports Kinematics—Part 2: Accuracy",
+      "year": 2022,
+      "type": "validation",
+      "category": "motion_capture",
+      "doi": "10.3390/s22072712",
+      "url": "https://www.mdpi.com/1424-8220/22/7/2712",
+      "topics": [
+        "multi_camera",
+        "joint_angles",
+        "sports"
+      ],
+      "setup": "Multi-camera Pose2Sim versus reference capture",
+      "limitations": "Validation of Pose2Sim cannot establish WHAM accuracy.",
+      "authors": [
+        "David Pagnon",
+        "Mathieu Domalain",
+        "Lionel Reveret"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://mdpi-res.com/d_attachment/sensors/sensors-22-02712/article_deploy/sensors-22-02712.pdf",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/19-pose2sim-accuracy.pdf",
+        "url": "https://mdpi-res.com/d_attachment/sensors/sensors-22-02712/article_deploy/sensors-22-02712.pdf",
+        "format": "pdf",
+        "bytes": 9525181,
+        "sha256": "597440b9169f934fc715fd847452348463072b92ab582e0d893a39a16ec8234b",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Sensors"
+    },
+    {
+      "id": "20-single-camera-movement",
+      "title": "Deep neural networks enable quantitative movement analysis using single-camera videos",
+      "year": 2020,
+      "type": "validation",
+      "category": "motion_capture",
+      "doi": "10.1038/s41467-020-17807-z",
+      "url": "https://www.nature.com/articles/s41467-020-17807-z",
+      "topics": [
+        "single_camera",
+        "gait",
+        "generalization"
+      ],
+      "setup": "Single-camera gait analysis in a clinical population",
+      "limitations": "Models and recording protocols are population-specific; no direct transfer to arbitrary sports videos.",
+      "authors": [
+        "Łukasz Kidziński",
+        "Bryan Yang",
+        "Jennifer L. Hicks",
+        "Apoorva Rajagopal",
+        "Scott L. Delp",
+        "Michael H. Schwartz"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://www.nature.com/articles/s41467-020-17807-z",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/20-single-camera-movement.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/20-single-camera-movement.pdf",
+        "url": "https://www.nature.com/articles/s41467-020-17807-z.pdf",
+        "format": "pdf",
+        "bytes": 4013228,
+        "sha256": "fca82e4d150039fda2944feabfcff4389d9b0aa606ebd56cfff724a2efe53b50",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Nature Communications"
+    },
+    {
+      "id": "21-marker-sets",
+      "title": "The influence of the marker set on inverse kinematics results to inform markerless motion capture annotations",
+      "year": 2025,
+      "type": "methods",
+      "category": "motion_capture",
+      "doi": "10.1038/s41598-025-97219-5",
+      "url": "https://www.nature.com/articles/s41598-025-97219-5",
+      "topics": [
+        "joint_centers",
+        "inverse_kinematics",
+        "definitions"
+      ],
+      "setup": "Marker-set comparisons for inverse kinematics",
+      "limitations": "Detected landmark centers and anatomical joint rotations are not interchangeable.",
+      "authors": [
+        "Marion Mundt",
+        "David Pagnon",
+        "Steffi Colyer"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://www.nature.com/articles/s41598-025-97219-5",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/21-marker-sets.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/21-marker-sets.pdf",
+        "url": "https://www.nature.com/articles/s41598-025-97219-5.pdf",
+        "format": "pdf",
+        "bytes": 3829972,
+        "sha256": "7da201249ee257b0b18a598566c0294eaf7940155398c5fb5b96fae0b80a7d84",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Scientific Reports"
+    },
+    {
+      "id": "22-wham",
+      "title": "WHAM: Reconstructing World-grounded Humans with Accurate 3D Motion",
+      "year": 2024,
+      "type": "conference_paper",
+      "category": "motion_capture",
+      "doi": "10.48550/arXiv.2312.07531",
+      "url": "https://arxiv.org/abs/2312.07531",
+      "topics": [
+        "single_camera",
+        "trajectory",
+        "contact_refinement"
+      ],
+      "setup": "Monocular reconstruction benchmarks; arXiv version 2 of a CVPR 2024 paper",
+      "limitations": "Benchmark performance is not clinical or jump-height validation; paper license does not license code, models or SMPL assets.",
+      "authors": [
+        "Soyong Shin",
+        "Juyong Kim",
+        "Eni Halilaj",
+        "Michael J. Black"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://arxiv.org/abs/2312.07531",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/22-wham.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/22-wham.pdf",
+        "url": "https://arxiv.org/pdf/2312.07531",
+        "format": "pdf",
+        "bytes": 10349556,
+        "sha256": "1eced982c6ad272be181f95f3b37e7568687f254e051bc3d42f1fc29ab02b659",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "source_version": "arXiv:2312.07531v2, revised 2024-04-18"
+    },
+    {
+      "id": "23-sports2d",
+      "title": "Sports2D: Compute 2D human pose and angles from a video or a webcam",
+      "year": 2024,
+      "type": "software_paper",
+      "category": "motion_capture",
+      "doi": "10.21105/joss.06849",
+      "url": "https://joss.theoj.org/papers/10.21105/joss.06849",
+      "topics": [
+        "single_camera",
+        "joint_angles",
+        "measurement_conventions"
+      ],
+      "setup": "2D pose and angle software",
+      "limitations": "Software publication does not establish accuracy for every movement or recording.",
+      "authors": [
+        "David Pagnon",
+        "HunMin Kim"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://joss.theoj.org/papers/10.21105/joss.06849",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/23-sports2d.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/23-sports2d.pdf",
+        "url": "https://joss.theoj.org/papers/10.21105/joss.06849.pdf",
+        "format": "pdf",
+        "bytes": 3019133,
+        "sha256": "7f7ae1a4df1e3afc191b77c97946ba79ef84b7e9af82f49c9da974fd81df4345",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Journal of Open Source Software"
+    },
+    {
+      "id": "24-cmj-reporting",
+      "title": "Assessment of Countermovement Jump: What Should We Report?",
+      "year": 2023,
+      "type": "measurement_study",
+      "category": "movement_research",
+      "doi": "10.3390/life13010190",
+      "url": "https://www.mdpi.com/2075-1729/13/1/190",
+      "topics": [
+        "jump",
+        "phases",
+        "reliability"
+      ],
+      "setup": "Countermovement jump metrics",
+      "limitations": "Force-platform metrics require force data; select only relevant kinematic concepts.",
+      "authors": [
+        "Zdravko Anicic",
+        "Danica Janicijevic",
+        "Olivera M. Knezevic",
+        "Amador Garcia-Ramos",
+        "Milos R. Petrovic",
+        "Dimitrije Cabarkapa",
+        "Dragan M. Mirkov"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verified": true,
+        "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9865236.1/PMC9865236.1.xml?md5=b2d80c51dc02164ad9735c1ccd48e6a8",
+        "evidence_file": "data/knowledge/licenses/24-cmj-reporting.license.xml",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/24-cmj-reporting.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9865236.1/PMC9865236.1.pdf?md5=1fb5b328104d964e0a8c3c397a93b91e",
+        "format": "pdf",
+        "bytes": 7008495,
+        "sha256": "30a8ad2ed74b1250689ea9a8ba2cf44e55cf6f44ab9de4a9328df83101fdbbc1",
+        "retrieved_on": "2026-10-12",
+        "repository": "NLM PubMed Central Open Access Dataset",
+        "repository_version": 1,
+        "is_manuscript": false,
+        "is_retracted": false
+      },
+      "journal": "Life",
+      "pmcid": "PMC9865236"
+    },
+    {
+      "id": "25-jump-height-methods",
+      "title": "An Evaluation of the Accuracy and Precision of Jump Height Measurements Using Different Technologies and Analytical Methods",
+      "year": 2022,
+      "type": "validation",
+      "category": "motion_capture",
+      "doi": "10.3390/app12010511",
+      "url": "https://www.mdpi.com/2076-3417/12/1/511",
+      "topics": [
+        "jump",
+        "height",
+        "measurement_definitions"
+      ],
+      "setup": "Multiple jump-measurement devices and calculation methods",
+      "limitations": "Pelvis rise, ankle clearance and center-of-mass flight height are different measurements.",
+      "authors": [
+        "Filipe Conceição",
+        "Martin Lewis",
+        "Hernâni Lopes",
+        "Elza M. M. Fonseca"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://mdpi-res.com/d_attachment/applsci/applsci-12-00511/article_deploy/applsci-12-00511.pdf",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/25-jump-height-methods.pdf",
+        "url": "https://mdpi-res.com/d_attachment/applsci/applsci-12-00511/article_deploy/applsci-12-00511.pdf",
+        "format": "pdf",
+        "bytes": 2041412,
+        "sha256": "d8659b7dd6cc6fa0be619af078e91992377b4f7b96ea4200f1db9f7d0970e720",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Applied Sciences"
+    },
+    {
+      "id": "26-smartphone-jump",
+      "title": "Quantifying Jump Height Using Markerless Motion Capture with a Single Smartphone",
+      "year": 2023,
+      "type": "validation",
+      "category": "motion_capture",
+      "doi": "10.1109/OJEMB.2023.3280127",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10249733/",
+      "topics": [
+        "jump",
+        "single_camera",
+        "height"
+      ],
+      "setup": "Single smartphone and OpenPose versus force plates and optical motion capture",
+      "limitations": "Validation applies to the studied method and participants, not to WHAM pelvis or ankle heights.",
+      "authors": [
+        "Timilehin B. Aderinola",
+        "Hananeh Younesian",
+        "Darragh Whelan",
+        "Brian Caulfield",
+        "Georgiana Ifrim"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verified": true,
+        "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10249733.1/PMC10249733.1.xml?md5=bbba44fae9be7cadc61f90feb218ee8e",
+        "evidence_file": "data/knowledge/licenses/26-smartphone-jump.license.xml",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/26-smartphone-jump.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10249733.1/PMC10249733.1.pdf?md5=acb0bb2e6100d55c1839609796dc4d1d",
+        "format": "pdf",
+        "bytes": 4216947,
+        "sha256": "4f028cd5c9e7960eb7a354e418db60ec1632627e98dee5510f523ad6017bc33e",
+        "retrieved_on": "2026-10-12",
+        "repository": "NLM PubMed Central Open Access Dataset",
+        "repository_version": 1,
+        "is_manuscript": false,
+        "is_retracted": false
+      },
+      "journal": "IEEE Open Journal of Engineering in Medicine and Biology",
+      "pmcid": "PMC10249733"
+    },
+    {
+      "id": "27-jump-phases",
+      "title": "Validation of Automated Countermovement Vertical Jump Analysis: Markerless Pose Estimation vs. 3D Marker-Based Motion Capture System",
+      "year": 2024,
+      "type": "validation",
+      "category": "motion_capture",
+      "doi": "10.3390/s24206624",
+      "url": "https://www.mdpi.com/1424-8220/24/20/6624",
+      "topics": [
+        "jump",
+        "phases",
+        "timing"
+      ],
+      "setup": "MMPose-based jump analysis versus 3D marker-based capture",
+      "limitations": "Timing and height validation are method-specific; force and safety are not measured by this application.",
+      "authors": [
+        "Jelena Aleksic",
+        "Dmitry Kanevsky",
+        "David Mesaroš",
+        "Olivera M. Knezevic",
+        "Dimitrije Cabarkapa",
+        "Branislav Bozovic",
+        "Dragan M. Mirkov"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-06624/article_deploy/sensors-24-06624.pdf",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/27-jump-phases.pdf",
+        "url": "https://mdpi-res.com/d_attachment/sensors/sensors-24-06624/article_deploy/sensors-24-06624.pdf",
+        "format": "pdf",
+        "bytes": 935015,
+        "sha256": "0632f0aa194b4fd9ea381acfbdfb0418d44d22c764e702d026f1442fe97981d8",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Sensors"
+    },
+    {
+      "id": "28-squat-terminology",
+      "title": "The Use of Free Weight Squats in Sports: A Narrative Review—Terminology and Biomechanics",
+      "year": 2024,
+      "type": "narrative_review",
+      "category": "movement_research",
+      "doi": "10.3390/app14051977",
+      "url": "https://www.mdpi.com/2076-3417/14/5/1977",
+      "topics": [
+        "squat",
+        "stance",
+        "depth",
+        "technique"
+      ],
+      "setup": "Free-weight squat literature",
+      "limitations": "Narrative review, not consensus guidance; loading and stance affect applicability to an unloaded video.",
+      "authors": [
+        "Michael H. Stone",
+        "W. Guy Hornsby",
+        "Satoshi Mizuguchi",
+        "Kimitake Sato",
+        "Daniel Gahreman",
+        "Marco Duca",
+        "Kevin M. Carroll",
+        "Michael W. Ramsey",
+        "Margaret E. Stone",
+        "Kyle C. Pierce",
+        "G. Gregory Haff"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://mdpi-res.com/d_attachment/applsci/applsci-14-01977/article_deploy/applsci-14-01977.pdf",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/28-squat-terminology.pdf",
+        "url": "https://mdpi-res.com/d_attachment/applsci/applsci-14-01977/article_deploy/applsci-14-01977.pdf",
+        "format": "pdf",
+        "bytes": 637616,
+        "sha256": "14119126212415607205b164964cf5528493607f05059604a781e8e6d7f32ac5",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Applied Sciences"
+    },
+    {
+      "id": "29-asymmetry",
+      "title": "The effect of lower inter-limb asymmetries on athletic performance: A systematic review and meta-analysis",
+      "year": 2023,
+      "type": "systematic_review_meta_analysis",
+      "category": "movement_research",
+      "doi": "10.1371/journal.pone.0286942",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0286942",
+      "topics": [
+        "asymmetry",
+        "performance",
+        "interpretation"
+      ],
+      "setup": "Lower-limb functional performance tests",
+      "limitations": "Strength or performance asymmetry is not equivalent to left-right geometric angle differences; no universal diagnostic cutoff.",
+      "authors": [
+        "Kai T. Fox",
+        "Liam T. Pearson",
+        "Kirsty M. Hicks"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0286942",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/29-asymmetry.license.html",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/29-asymmetry.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0286942&type=printable",
+        "format": "pdf",
+        "bytes": 2421205,
+        "sha256": "90b224f4fa3e4cf6ffdaf20247cfef3d72926a2a338ebd70d0b43d1dfa142f19",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "PLOS ONE"
+    },
+    {
+      "id": "30-my-jump",
+      "title": "Reliability and validity of “My Jump 2” application for countermovement jump free arm and interlimb jump symmetry in different sports of professional athletes",
+      "year": 2024,
+      "type": "validation",
+      "category": "motion_capture",
+      "doi": "10.7717/peerj.17658",
+      "url": "https://peerj.com/articles/17658/",
+      "topics": [
+        "jump",
+        "flight_time",
+        "reliability"
+      ],
+      "setup": "Video app versus force platform in professional athletes",
+      "limitations": "App-specific validation does not validate WHAM; do not equate inferred airtime with confirmed floor contact.",
+      "authors": [
+        "Yong Peng",
+        "Shaotong Sun",
+        "Yudi Wang",
+        "Ya xuan Qin",
+        "Di Qin"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "verified": true,
+        "evidence_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11244033.1/PMC11244033.1.xml?md5=811410253ea892cd1ceec6199f02078c",
+        "evidence_file": "data/knowledge/licenses/30-my-jump.license.xml",
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/30-my-jump.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11244033.1/PMC11244033.1.pdf?md5=1318cf8deb16b1522f22f7eb5bb0a03e",
+        "format": "pdf",
+        "bytes": 4212483,
+        "sha256": "9e06608c8803b56f841155e17862025e884fb65d365025309584f653aa82522a",
+        "retrieved_on": "2026-10-12",
+        "repository": "NLM PubMed Central Open Access Dataset",
+        "repository_version": 1,
+        "is_manuscript": false,
+        "is_retracted": false
+      },
+      "journal": "PeerJ",
+      "pmcid": "PMC11244033"
+    },
+    {
+      "id": "31-strength-training",
+      "title": "Resistance Training Recommendations to Maximize Muscle Hypertrophy in an Athletic Population: Position Stand of the IUSCA",
+      "year": 2021,
+      "type": "position_stand",
+      "category": "training_and_coaching",
+      "doi": "10.47206/ijsc.v1i1.81",
+      "url": "https://journal.iusca.org/index.php/Journal/article/view/81",
+      "topics": [
+        "resistance_training",
+        "hypertrophy",
+        "programming"
+      ],
+      "setup": "Position stand on hypertrophy-oriented resistance training in athletic populations",
+      "limitations": "Hypertrophy-focused recommendations are not universal strength or sport-performance prescriptions. Apply to the user's goals and training experience, not inferred force or muscle growth from video.",
+      "authors": [
+        "Brad Schoenfeld",
+        "James Fisher",
+        "Jozo Grgic",
+        "Cody Haun",
+        "Eric Helms",
+        "Stuart Phillips",
+        "James Steele",
+        "Andrew Vigotsky"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://journal.iusca.org/index.php/Journal/article/view/81",
+        "evidence_file": "data/knowledge/licenses/31-strength-training.license.html",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/31-strength-training.pdf",
+        "url": "https://journal.iusca.org/index.php/Journal/article/download/81/140/5323",
+        "format": "pdf",
+        "bytes": 646465,
+        "sha256": "363c70e11d63ca6eb77c2282c1998356a318d0d715f77d3d5ecacd3a43769d4e",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "International Journal of Strength and Conditioning"
+    },
+    {
+      "id": "32-coaching-feedback",
+      "title": "How can instructions and feedback with external focus be shaped to enhance motor learning in children? A systematic review",
+      "year": 2022,
+      "type": "systematic_review",
+      "category": "training_and_coaching",
+      "doi": "10.1371/journal.pone.0264873",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0264873",
+      "topics": [
+        "motor_learning",
+        "feedback",
+        "coaching_cues",
+        "children"
+      ],
+      "setup": "Functional gross motor tasks in children aged 2–18 with typical or atypical development",
+      "limitations": "The review included 13 studies of low methodological quality, with conflicting or limited evidence. It does not establish that external-focus cues are always best or generalize directly to adult athletes.",
+      "authors": [
+        "Ingrid P. A. van der Veer",
+        "Evi Verbecque",
+        "Eugene A. A. Rameckers",
+        "Caroline H. G. Bastiaenen",
+        "Katrijn Klingels"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0264873",
+        "evidence_file": "data/knowledge/licenses/32-coaching-feedback.license.html",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/32-coaching-feedback.pdf",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0264873&type=printable",
+        "format": "pdf",
+        "bytes": 1534855,
+        "sha256": "6495f8496e7bf1a7462395681dc6e9cafd2e2dfab49671d11a5f769d8110d48c",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "PLOS ONE"
+    },
+    {
+      "id": "33-plyometric-training",
+      "title": "Plyometric-Jump Training Effects on Physical Fitness and Sport-Specific Performance According to Maturity: A Systematic Review with Meta-analysis",
+      "year": 2023,
+      "type": "systematic_review_meta_analysis",
+      "category": "training_and_coaching",
+      "doi": "10.1186/s40798-023-00568-6",
+      "url": "https://link.springer.com/article/10.1186/s40798-023-00568-6",
+      "topics": [
+        "jump",
+        "plyometrics",
+        "training_adaptations",
+        "maturity"
+      ],
+      "setup": "Controlled plyometric-jump training studies in healthy participants younger than 18, compared by maturity status",
+      "limitations": "Youth maturity-specific findings are not universal adult training recommendations. Video measurements cannot determine biological maturity, training tolerance, injury risk or training adaptations.",
+      "authors": [
+        "Rodrigo Ramirez-Campillo",
+        "Andrew Sortwell",
+        "Jason Moran",
+        "José Afonso",
+        "Filipe Manuel Clemente",
+        "Rhodri S. Lloyd",
+        "Jon L. Oliver",
+        "Jason Pedley",
+        "Urs Granacher"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://link.springer.com/article/10.1186/s40798-023-00568-6",
+        "evidence_file": "data/knowledge/licenses/33-plyometric-training.license.html",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/33-plyometric-training.pdf",
+        "url": "https://link.springer.com/content/pdf/10.1186/s40798-023-00568-6.pdf",
+        "format": "pdf",
+        "bytes": 1899189,
+        "sha256": "26c0e033a4c3996bf567937af95683b7387295ed5b9d1d0f1fe0375792f70efa",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Sports Medicine - Open"
+    },
+    {
+      "id": "34-training-load",
+      "title": "The Current State of Subjective Training Load Monitoring: Follow-Up and Future Directions",
+      "year": 2022,
+      "type": "current_opinion",
+      "category": "training_and_coaching",
+      "doi": "10.1186/s40798-022-00433-y",
+      "url": "https://link.springer.com/article/10.1186/s40798-022-00433-y",
+      "topics": [
+        "training_load",
+        "perceived_exertion",
+        "monitoring",
+        "individualization"
+      ],
+      "setup": "Current opinion with modeling examples from two groups of elite athletes around the 2016 Olympic Games",
+      "limitations": "Not a consensus statement or systematic review. Proposed load models are context-dependent, not validated universal injury-risk cutoffs. Perceived exertion and load history must be supplied, not inferred from a short video.",
+      "authors": [
+        "Joseph O. C. Coyne",
+        "Aaron J. Coutts",
+        "Robert U. Newton",
+        "G. Gregory Haff"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://link.springer.com/article/10.1186/s40798-022-00433-y",
+        "evidence_file": "data/knowledge/licenses/34-training-load.license.html",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/34-training-load.pdf",
+        "url": "https://link.springer.com/content/pdf/10.1186/s40798-022-00433-y.pdf",
+        "format": "pdf",
+        "bytes": 1592160,
+        "sha256": "d5b283f2231f8e4f9d803c514cfe94b6b594330f3a82427ed5c83e0664a46254",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Sports Medicine - Open"
+    },
+    {
+      "id": "35-recovery",
+      "title": "An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis",
+      "year": 2018,
+      "type": "systematic_review_meta_analysis",
+      "category": "training_and_coaching",
+      "doi": "10.3389/fphys.2018.00403",
+      "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2018.00403/full",
+      "topics": [
+        "recovery",
+        "soreness",
+        "perceived_fatigue",
+        "training"
+      ],
+      "setup": "Post-exercise recovery interventions and markers of muscle damage, soreness, fatigue and inflammation",
+      "limitations": "Acute recovery markers are not evidence of long-term performance gains or an individual's readiness. Do not diagnose fatigue, muscle damage or inflammation from pose measurements; this is a 2018 evidence snapshot.",
+      "authors": [
+        "Olivier Dupuy",
+        "Wafa Douzi",
+        "Dimitri Theurot",
+        "Laurent Bosquet",
+        "Benoit Dugué"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2018.00403/full",
+        "evidence_file": "data/knowledge/licenses/35-recovery.license.html",
+        "verified": true,
+        "verified_on": "2026-10-12"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/35-recovery.pdf",
+        "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2018.00403/pdf",
+        "format": "pdf",
+        "bytes": 2374165,
+        "sha256": "69bbf92e0eb57427c99575431b631e120239b4a964cb0a4bff4db420b3736a1b",
+        "retrieved_on": "2026-10-12"
+      },
+      "journal": "Frontiers in Physiology"
+    },
+    {
+      "id": "36-landing-training",
+      "title": "Training interventions to reduce the risk of injury to the lower extremity joints during landing movements in adult athletes: a systematic review and meta-analysis",
+      "year": 2023,
+      "type": "systematic_review_meta_analysis",
+      "category": "training_and_coaching",
+      "doi": "10.1136/bmjsem-2022-001508",
+      "url": "https://doi.org/10.1136/bmjsem-2022-001508",
+      "topics": [
+        "jump",
+        "landing",
+        "knee_flexion",
+        "training_interventions"
+      ],
+      "setup": "Drop-jump and other landing tasks in adult amateur athletes; 31 intervention studies (974 participants)",
+      "limitations": "Framed around injury risk; landing kinematics and forces are surrogate outcomes, not injuries. Use for how training changes landing technique, not for injury-risk claims.",
+      "authors": [
+        "Chantal Bathe",
+        "Lena Fennen",
+        "Theresa Heering",
+        "Alexander Greif",
+        "Rosemary Dubbeldam"
+      ],
+      "license": {
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "evidence_url": "https://europepmc.org/article/PMC/PMC10254820",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/36-landing-training.license.xml",
+        "verified_on": "2026-12-10"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/36-landing-training.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10254820.1/PMC10254820.1.pdf",
+        "format": "pdf",
+        "bytes": 1768645,
+        "sha256": "c2103e1f043042e6cd8aa0e2d63c67bb93cbe300cc5b100e1c6aa15f1ef16a38",
+        "retrieved_on": "2026-12-10"
+      },
+      "journal": "BMJ open sport & exercise medicine"
+    },
+    {
+      "id": "37-squat-load-fatigue",
+      "title": "Effects of Intensity and Fatigue on the Kinetics and Kinematics of the Barbell Squat, Bench Press, and Deadlift in Experienced Lifters: A Systematic Review",
+      "year": 2025,
+      "type": "systematic_review",
+      "category": "movement_research",
+      "doi": "10.1186/s40798-025-00921-x",
+      "url": "https://doi.org/10.1186/s40798-025-00921-x",
+      "topics": [
+        "squat",
+        "fatigue",
+        "load",
+        "trunk_lean",
+        "technique"
+      ],
+      "setup": "Barbell squat, bench press and deadlift in experienced adult lifters across loads and during fatiguing sets",
+      "limitations": "Mostly lab-based studies with heterogeneous methods; findings describe trained lifters and barbell lifts.",
+      "authors": [
+        "Javad A Bakhshinejad",
+        "Jared D Ramer",
+        "Kristen A Dunsmore",
+        "Luke M Pelton",
+        "Lars Berglund"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://europepmc.org/article/PMC/PMC12521083",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/37-squat-load-fatigue.license.json",
+        "verified_on": "2026-12-10"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/37-squat-load-fatigue.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12521083.1/PMC12521083.1.pdf",
+        "format": "pdf",
+        "bytes": 2195787,
+        "sha256": "34a3ea03da56b94eac218185f27fa9bee50d1fa044dbce6f131b93a9195be72a",
+        "retrieved_on": "2026-12-10"
+      },
+      "journal": "Sports medicine - open"
+    },
+    {
+      "id": "38-squat-biomechanics",
+      "title": "A Biomechanical Review of the Squat Exercise: Implications for Clinical Practice",
+      "year": 2024,
+      "type": "narrative_review",
+      "category": "movement_research",
+      "doi": "10.26603/001c.94600",
+      "url": "https://doi.org/10.26603/001c.94600",
+      "topics": [
+        "squat",
+        "depth",
+        "trunk_lean",
+        "knee_hip_loading",
+        "technique"
+      ],
+      "setup": "Bodyweight and loaded squats in adults; clinical commentary on depth, trunk lean, tibia angle and stance",
+      "limitations": "Clinical commentary (level 5 evidence) focused on joint loading for rehabilitation; loads and moments are not measured by this application.",
+      "authors": [
+        "Rachel K Straub",
+        "Christopher M Powers"
+      ],
+      "license": {
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "evidence_url": "https://europepmc.org/article/PMC/PMC10987311",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/38-squat-biomechanics.license.json",
+        "verified_on": "2026-12-10"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/38-squat-biomechanics.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10987311.1/PMC10987311.1.pdf",
+        "format": "pdf",
+        "bytes": 1772295,
+        "sha256": "5416791660e3183ade77ebfd907bf42cf0c68ba9e105f3d1ba59754ddc4fa720",
+        "retrieved_on": "2026-12-10"
+      },
+      "journal": "International journal of sports physical therapy"
+    },
+    {
+      "id": "39-plyometric-adult-women",
+      "title": "From a female perspective: plyometric training's impact on jump, sprint, and change-of-direction performance in adult female athletes-a systematic review and meta-analysis",
+      "year": 2025,
+      "type": "systematic_review_meta_analysis",
+      "category": "training_and_coaching",
+      "doi": "10.3389/fphys.2025.1633089",
+      "url": "https://doi.org/10.3389/fphys.2025.1633089",
+      "topics": [
+        "jump",
+        "plyometrics",
+        "sprint",
+        "change_of_direction",
+        "women"
+      ],
+      "setup": "Plyometric training trials in adult female athletes; jump, sprint and change-of-direction outcomes",
+      "limitations": "Female athletes only; heterogeneous training programmes and sports.",
+      "authors": [
+        "Rongting Zhao",
+        "Jiwei Yao",
+        "Yangjian Dong"
+      ],
+      "license": {
+        "name": "CC BY",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://europepmc.org/article/PMC/PMC12477254",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/39-plyometric-adult-women.license.xml",
+        "verified_on": "2026-12-10",
+        "note": "The article states CC BY without a version; Frontiers publishes under CC BY 4.0."
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/39-plyometric-adult-women.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12477254.1/PMC12477254.1.pdf",
+        "format": "pdf",
+        "bytes": 57412429,
+        "sha256": "43bbaeaf61fb21cfc9c90dbc248b22375a3d268a97373c746ac6a44f721d8c26",
+        "retrieved_on": "2026-12-10"
+      },
+      "journal": "Frontiers in physiology"
+    },
+    {
+      "id": "40-jump-arm-swing",
+      "title": "An arm swing enhances the proximal-to-distal delay in joint extension during a countermovement jump",
+      "year": 2024,
+      "type": "measurement_study",
+      "category": "movement_research",
+      "doi": "10.1038/s41598-024-70194-z",
+      "url": "https://doi.org/10.1038/s41598-024-70194-z",
+      "topics": [
+        "jump",
+        "arm_swing",
+        "coordination",
+        "technique"
+      ],
+      "setup": "Countermovement jumps with and without arm swing in 21 sport-active adults (18-50 years)",
+      "limitations": "Single laboratory study; joint timing from marker-based motion capture and force plates.",
+      "authors": [
+        "Christina M Cefai",
+        "Joseph W Shaw",
+        "Emily J Cushion",
+        "Daniel J Cleather"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://europepmc.org/article/PMC/PMC11368957",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/40-jump-arm-swing.license.xml",
+        "verified_on": "2026-12-10"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/40-jump-arm-swing.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11368957.1/PMC11368957.1.pdf",
+        "format": "pdf",
+        "bytes": 1379323,
+        "sha256": "3fa8f492fa1daf55acdf805feef40910fc1ac8feeeb81a97ac51aa309f045a75",
+        "retrieved_on": "2026-12-10"
+      },
+      "journal": "Scientific reports"
+    },
+    {
+      "id": "41-landing-asymmetry",
+      "title": "Asymmetry of inter-joint coordination patterns and variability between dominant and non-dominant legs during landing in young healthy adults: a cross-sectional study",
+      "year": 2026,
+      "type": "measurement_study",
+      "category": "movement_research",
+      "doi": "10.1186/s13102-026-01949-6",
+      "url": "https://doi.org/10.1186/s13102-026-01949-6",
+      "topics": [
+        "jump",
+        "landing",
+        "asymmetry",
+        "coordination"
+      ],
+      "setup": "Single-leg drop landings with dominant and non-dominant legs in 41 healthy active adults",
+      "limitations": "Cross-sectional study of coordination variability; left-right differences are not a performance or injury threshold.",
+      "authors": [
+        "Xiaomei Hu",
+        "Shihan Chen",
+        "Cheuk Yin Ho",
+        "Xian Song",
+        "Yijian Yang"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://europepmc.org/article/PMC/PMC13753479",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/41-landing-asymmetry.license.xml",
+        "verified_on": "2026-12-10"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/41-landing-asymmetry.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13753479.1/PMC13753479.1.pdf",
+        "format": "pdf",
+        "bytes": 2074049,
+        "sha256": "bacbb228a431e5ab2c50fcb439a0cf655623cfb5660bc09def4fc683a5a84b16",
+        "retrieved_on": "2026-12-10"
+      },
+      "journal": "BMC sports science, medicine & rehabilitation"
+    },
+    {
+      "id": "42-coach-instructions",
+      "title": "Focus of Attention in Coach Instructions for Technique Training in Sports: A Scrutinized Review of Review Studies",
+      "year": 2023,
+      "type": "review",
+      "category": "training_and_coaching",
+      "doi": "10.3390/jfmk8010007",
+      "url": "https://doi.org/10.3390/jfmk8010007",
+      "topics": [
+        "coaching_cues",
+        "focus_of_attention",
+        "feedback",
+        "technique"
+      ],
+      "setup": "Review of reviews on internal and external focus instructions for technique training in sport, mostly young adults",
+      "limitations": "Review of reviews; argues context matters and does not give fixed cue wording.",
+      "authors": [
+        "Inge Werner",
+        "Peter Federolf"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://europepmc.org/article/PMC/PMC9844492",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/42-coach-instructions.license.xml",
+        "verified_on": "2026-12-10"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/42-coach-instructions.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9844492.1/PMC9844492.1.pdf",
+        "format": "pdf",
+        "bytes": 258245,
+        "sha256": "85e44a344810f97aee3ce381e4bb21512ce913cfffef05c64f89337e35e2194c",
+        "retrieved_on": "2026-12-10"
+      },
+      "journal": "Journal of functional morphology and kinesiology"
+    },
+    {
+      "id": "43-attentional-focus-strength",
+      "title": "Acute and Long-Term Effects of Attentional Focus Strategies on Muscular Strength: A Meta-Analysis",
+      "year": 2021,
+      "type": "systematic_review_meta_analysis",
+      "category": "training_and_coaching",
+      "doi": "10.3390/sports9110153",
+      "url": "https://doi.org/10.3390/sports9110153",
+      "topics": [
+        "focus_of_attention",
+        "coaching_cues",
+        "strength",
+        "resistance_training"
+      ],
+      "setup": "Adults, mostly resistance-trained; 10 studies of attentional focus during strength tasks",
+      "limitations": "Few long-term studies; outcomes are muscular strength, not movement technique.",
+      "authors": [
+        "Jozo Grgic",
+        "Ivan Mikulic",
+        "Pavle Mikulic"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://europepmc.org/article/PMC/PMC8622562",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/43-attentional-focus-strength.license.xml",
+        "verified_on": "2026-12-10"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/43-attentional-focus-strength.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8622562.1/PMC8622562.1.pdf",
+        "format": "pdf",
+        "bytes": 715974,
+        "sha256": "e659ecdc65a38391611ede0f2ce71715d7745801ff8eab5aea8c22e865066403",
+        "retrieved_on": "2026-12-10"
+      },
+      "journal": "Sports (Basel, Switzerland)"
+    },
+    {
+      "id": "44-drop-jump-training",
+      "title": "Methodological considerations for determining the volume and intensity of drop jump training. A systematic, critical and prepositive review",
+      "year": 2023,
+      "type": "systematic_review",
+      "category": "training_and_coaching",
+      "doi": "10.3389/fphys.2023.1181781",
+      "url": "https://doi.org/10.3389/fphys.2023.1181781",
+      "topics": [
+        "jump",
+        "plyometrics",
+        "training_volume",
+        "training_intensity"
+      ],
+      "setup": "Randomised trials of drop-jump training in athletes and active people aged 16-40 (mean about 26 years)",
+      "limitations": "Includes a few participants aged 16-17; training prescriptions vary widely between trials.",
+      "authors": [
+        "Raynier Montoro-Bombú",
+        "Hugo Sarmento",
+        "Carlo Buzzichelli",
+        "Nelio Alfano Moura",
+        "Juan José Gonzáles Badillo",
+        "Amândio Santos",
+        "Luís Rama"
+      ],
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence_url": "https://europepmc.org/article/PMC/PMC10160442",
+        "verified": true,
+        "evidence_file": "data/knowledge/licenses/44-drop-jump-training.license.xml",
+        "verified_on": "2026-12-10"
+      },
+      "download": {
+        "status": "downloaded",
+        "file": "data/knowledge/raw/44-drop-jump-training.pdf",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10160442.1/PMC10160442.1.pdf",
+        "format": "pdf",
+        "bytes": 1233442,
+        "sha256": "4c91a05fa73b33fba00c34b4caa8bb8b27318b2e16f8ddbadbe058e032aedd69",
+        "retrieved_on": "2026-12-10"
+      },
+      "journal": "Frontiers in physiology"
+    }
+  ],
+  "download_summary": {
+    "selected": 44,
+    "downloaded": 44,
+    "unavailable": 0,
+    "total_document_bytes": 277438879,
+    "checked_on": "2026-12-10"
+  }
+}
