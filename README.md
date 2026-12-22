@@ -6,6 +6,10 @@ Biomech Coach is a local movement-analysis agent that you can extend with your
 own movements and research papers. All models run on your machine, so videos,
 results and chats stay on it.
 
+## Demo
+
+https://github.com/user-attachments/assets/be83b42b-6af0-49e9-aa7f-24808e1ece09
+
 From a video recorded with one camera, it estimates the person's 3D pose,
 measures joint angles, heights and timing, and detects the repetitions and phases
 of a movement (squat and jump are included). A local language model then writes
@@ -32,11 +36,6 @@ How it works:
 
 All results are estimates from video. They are not force, clinical or injury-risk
 measurements.
-
-## Demo
-
-https://github.com/user-attachments/assets/f3fa449f-b8f8-4eae-9d42-24407d64a63b
-
 
 ## Contents
 
