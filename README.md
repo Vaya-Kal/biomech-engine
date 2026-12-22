@@ -33,7 +33,10 @@ How it works:
 All results are estimates from video. They are not force, clinical or injury-risk
 measurements.
 
-<!-- Demo video -->
+## Demo
+
+https://github.com/user-attachments/assets/f3fa449f-b8f8-4eae-9d42-24407d64a63b
+
 
 ## Contents
 
